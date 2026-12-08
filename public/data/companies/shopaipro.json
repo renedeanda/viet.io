@@ -1,0 +1,11 @@
+{
+  "logoUrl": "/img/company/shopaipro.png",
+  "industry": "Infrastructure",
+  "businessType": "Product",
+  "description": "ShopAIPro is a Vietnamese AI API storefront with Vietnamese and English documentation, public token pricing by model, and paid API-key plans for Codex CLI.",
+  "website": "shopaipro.tech",
+  "name": "ShopAIPro",
+  "slug": "shopaipro",
+  "hiring": false,
+  "tagline": "AI API gateway and Codex CLI access plans"
+}
